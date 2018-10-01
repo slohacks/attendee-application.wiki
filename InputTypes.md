@@ -1,4 +1,4 @@
-# Welcome to SLO Hacks Attendee Application Input Types
+# SLO Hacks Attendee Application Input Types
 
 For the attendee frontend application questionnaire, the projects runs using Redux Form, and React Router.
 
