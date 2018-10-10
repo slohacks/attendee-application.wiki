@@ -75,6 +75,30 @@ In addition, you need to pass an options property with the question to indicate 
 ```
 The option property takes in an object with the keys as the choices and the value for that specific choice.
 
+## MultiSelect.jsx
+
+The MultiSelect component will render a drop-down like the SelectInput component, but will allow the use of an **other** option, where the user can enter their own input for the given question.
+
+For the MultiSelect component to function correctly add the **Other** option at the end of the options property and make the value equal to # of options available.
+```
+        {
+          "id": "ethnicity",
+          "title": "What's your ethnicity?",
+          "inputType": "multiSelect",
+          "options": {
+            "American Indian or Alaska Native": 0,
+            "Asian": 1,
+            "Black or African American": 2,
+            "Hispanic or Latino": 3,
+            "Native Hawaiian or Other Pacific Islander": 4,
+            "White": 5,
+            "Other": 6
+          }
+        }
+```
+
+Although validation isn't specified in the question, you can manually add validation to the page that is expected to have a Multi-Select component.
+
 ## FileInput.jsx
 
 The FileInput component will render a field for allowing a user to upload a file. When the user uploads a file, the file name is stored in the redux store and retrieved as JSON.
